@@ -3,10 +3,28 @@
   "upload_type": "software",
   "description": "Code, data and figures for the manuscript 'SecAgentBench as a Simulation-Based Study for Adversarial Robustness of LLM-Based Security Agents'. Version 2 adds a label fix, a closed-form ASR model, a Monte Carlo accuracy protocol, Sobol sensitivity analysis, ABC calibration, a sequential cross-layer chain model, and SOC-Mini, a small real-LLM experiment (Qwen2.5-7B, Llama-3.1-8B; 2,880 pipeline runs on synthetic incidents) with its Kaggle notebook and raw outputs.",
   "creators": [
-    {"name": "Phan, Thanh Son", "affiliation": "Victoria Pacific University", "orcid": "0009-0000-6110-2586"},
-    {"name": "Ha, Van Muon", "affiliation": "Telecommunications University"},
-    {"name": "Truong, Phi Ho", "affiliation": "Telecommunications University"}
+    {
+      "name": "Phan, Thanh Son",
+      "affiliation": "Victoria Pacific University",
+      "orcid": "0009-0000-6110-2586"
+    },
+    {
+      "name": "Ha, Van Muon",
+      "affiliation": "Telecommunications University"
+    },
+    {
+      "name": "Truong, Phi Ho",
+      "affiliation": "Telecommunications University"
+    }
   ],
-  "keywords": ["LLM agents", "adversarial robustness", "security operations center", "prompt injection", "Monte Carlo simulation", "sensitivity analysis"],
-  "version": "2.0.0"
+  "keywords": [
+    "LLM agents",
+    "adversarial robustness",
+    "security operations center",
+    "prompt injection",
+    "Monte Carlo simulation",
+    "sensitivity analysis"
+  ],
+  "version": "2.0.0",
+  "license": "MIT"
 }

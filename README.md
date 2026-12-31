@@ -83,6 +83,10 @@ If you use this package, please cite the software record and the article once pu
 DOI of this version (v2.0.0): 10.5281/zenodo.25825674. DOI for all versions (resolves to the latest): 10.5281/zenodo.25825673.
 See also `CITATION.cff`.
 
+## License
+
+Released under the MIT License (see `LICENSE`).
+
 ## Contact
 
 Phan Thanh Son, Faculty of Aviation and Applied Technology, Victoria Pacific University, Khanh Hoa, Vietnam

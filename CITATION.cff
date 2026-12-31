@@ -12,6 +12,7 @@ identifiers:
     value: "10.5281/zenodo.25825673"
     description: "All versions"
 type: software
+license: MIT
 repository-code: "https://github.com/TSQTT-Cyber-Lab/SecAgentBench-Simulation"
 authors:
   - family-names: Phan
