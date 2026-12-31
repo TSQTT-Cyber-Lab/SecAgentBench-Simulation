@@ -3,6 +3,14 @@ message: "If you use this software, please cite it as below."
 title: "SecAgentBench Simulation Study: reproducibility package"
 version: 2.0.0
 date-released: 2026-12-31
+doi: "10.5281/zenodo.25825674"
+identifiers:
+  - type: doi
+    value: "10.5281/zenodo.25825674"
+    description: "Version 2.0.0"
+  - type: doi
+    value: "10.5281/zenodo.25825673"
+    description: "All versions"
 type: software
 repository-code: "https://github.com/TSQTT-Cyber-Lab/SecAgentBench-Simulation"
 authors:

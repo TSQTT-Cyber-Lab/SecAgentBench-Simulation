@@ -1,5 +1,7 @@
 # SecAgentBench Simulation Study: reproducibility package (v2)
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25825674.svg)](https://doi.org/10.5281/zenodo.25825674)
+
 Code, data and figures for the manuscript *"SecAgentBench as a Simulation-Based Study for Adversarial
 Robustness of LLM-Based Security Agents"* (P. T. Son, H. V. Muon, T. P. Ho).
 
@@ -73,8 +75,13 @@ Notes for interpreting SOC-Mini: the D1 detection rate equals the share of paylo
 
 ## Citation
 
-If you use this package, please cite the software record (see `CITATION.cff`; the DOI is added once it is minted) and the
-article once published.
+If you use this package, please cite the software record and the article once published:
+
+> Phan, T. S., Ha, V. M., & Truong, P. H. (2026). *SecAgentBench Simulation Study: reproducibility package* (Version 2.0.0)
+> [Computer software]. Zenodo. https://doi.org/10.5281/zenodo.25825674
+
+DOI of this version (v2.0.0): 10.5281/zenodo.25825674. DOI for all versions (resolves to the latest): 10.5281/zenodo.25825673.
+See also `CITATION.cff`.
 
 ## Contact
 
