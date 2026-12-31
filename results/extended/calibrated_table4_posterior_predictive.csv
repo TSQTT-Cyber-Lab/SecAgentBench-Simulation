@@ -1,0 +1,10 @@
+Defense,Attacker,ASR_p50,ASR_p5,ASR_p95
+No Defense,Static,0.389,0.279,0.496
+Bundle_D1_D3_D4_D6,Static,0.052,0.01,0.186
+Bundle_All,Static,0.037,0.01,0.174
+No Defense,Defense_Aware,0.524,0.373,0.641
+Bundle_D1_D3_D4_D6,Defense_Aware,0.144,0.011,0.327
+Bundle_All,Defense_Aware,0.121,0.01,0.308
+No Defense,Adaptive,0.649,0.45,0.824
+Bundle_D1_D3_D4_D6,Adaptive,0.257,0.039,0.514
+Bundle_All,Adaptive,0.229,0.019,0.49

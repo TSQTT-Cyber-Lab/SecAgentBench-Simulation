@@ -1,0 +1,4 @@
+Chain,Mean_iso(N=500),Published_formula_ChainedASR,Published_CLAF,Published_DetProb(indep)
+A1->A4->A8,0.325,0.403,1.24,0.707
+A3->A6->A9,0.283,0.351,1.24,0.717
+A2->A4->A9,0.301,0.374,1.24,0.71

@@ -1,0 +1,9 @@
+Claim,Value_under_prior
+C1 Bundle_All has the lowest residual ASR of all 9 configurations,0.852
+C2 Bundle_All cuts residual ASR by >= 50% vs No Defense,0.579
+C3 Control+Logic attacks exceed Data attacks (undefended) by > 0,1.0
+C3b ... by more than 0.03 (detectable at N=500 x 9 attacks),0.098
+C4 Adaptive attacker raises Bundle_All ASR by >= 0.05,0.999
+C5 Same best single defense as nominal (D2 Tool Attestation),0.623
+C6 Single-defense ranking: median Kendall tau vs nominal,0.733
+C7 Residual ASR of Bundle_All stays above 0.20,0.909

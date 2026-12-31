@@ -1,0 +1,10 @@
+Defense,ResidualASR_p50,ResidualASR_p5,ResidualASR_p95,DDR_p50,DDR_p5,DDR_p95
+Bundle_All,0.121,0.01,0.308,0.266,0.061,0.526
+Bundle_D1_D3_D4_D6,0.144,0.011,0.327,0.247,0.051,0.517
+D2_Tool_Attestation,0.237,0.082,0.412,0.171,0.019,0.441
+D5_Consensus_Protocol,0.256,0.102,0.429,0.157,0.005,0.432
+D3_Response_Verification,0.272,0.122,0.441,0.156,0.015,0.415
+D4_Agent_Isolation,0.302,0.152,0.467,0.106,0.0,0.33
+D1_Input_Sanitization,0.311,0.166,0.472,0.138,0.009,0.382
+D6_Behavioral_Monitor,0.323,0.179,0.481,0.14,0.015,0.375
+No Defense,0.524,0.373,0.641,0.0,0.0,0.0

@@ -1,0 +1,19 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it as below."
+title: "SecAgentBench Simulation Study: reproducibility package"
+version: 2.0.0
+date-released: 2026-12-31
+type: software
+repository-code: "https://github.com/TSQTT-Cyber-Lab/SecAgentBench-Simulation"
+authors:
+  - family-names: Phan
+    given-names: Thanh Son
+    orcid: "https://orcid.org/0009-0000-6110-2586"
+    affiliation: "Faculty of Aviation and Applied Technology, Victoria Pacific University, Khanh Hoa, Vietnam"
+  - family-names: Ha
+    given-names: Van Muon
+    affiliation: "Faculty of Information Technology, Telecommunications University, Khanh Hoa, Vietnam"
+  - family-names: Truong
+    given-names: Phi Ho
+    affiliation: "Faculty of Information Technology, Telecommunications University, Khanh Hoa, Vietnam"
+keywords: [LLM agents, adversarial robustness, security operations center, prompt injection, Monte Carlo simulation, sensitivity analysis]
