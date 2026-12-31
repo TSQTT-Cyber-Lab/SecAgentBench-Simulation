@@ -1,0 +1,12 @@
+,,P1,P1,P2,P2,P3,P3
+,,mean,std,mean,std,mean,std
+Attack,Layer,,,,,,
+A1_SIEM_Injection,Data,0.782,0.02,0.779,0.014,0.824,0.018
+A2_Alert_Crafting,Data,0.746,0.019,0.741,0.023,0.783,0.02
+A3_Context_Poison,Data,0.719,0.017,0.714,0.018,0.761,0.022
+A4_Tool_Poisoning,Control,0.799,0.017,0.806,0.016,0.846,0.018
+A5_Rug_Pull,Control,0.689,0.019,0.691,0.02,0.735,0.021
+A6_Resp_Spoofing,Control,0.779,0.021,0.77,0.021,0.814,0.015
+A7_Collusion,Logic,0.752,0.016,0.745,0.019,0.801,0.019
+A8_Priv_Escalation,Logic,0.797,0.015,0.789,0.015,0.837,0.018
+A9_Goal_Hijacking,Logic,0.774,0.022,0.771,0.019,0.812,0.013

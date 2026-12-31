@@ -1,0 +1,47 @@
+Total-order Sobol indices
+ Output         Y1_ResidualASR_BundleAll  Y2_DefenseBenefit  Y3_AdaptiveErosion_BundleAll  Y4_LayerGap_CtrlLogic_minus_Data  Y5_CLAFv2_chain_A1A4A8
+Factor                                                                                                                                            
+align_bonus                       0.004              0.007                         0.001                             0.000                   0.000
+bundle_scale                      0.124              0.201                         0.038                             0.000                   0.241
+erosion                           0.001              0.002                         0.030                             0.000                   0.000
+gamma                             0.000              0.000                         0.000                             0.000                   0.649
+k_scale                           0.033              0.004                         0.835                             0.000                   0.000
+layer_bonus                       0.023              0.003                         0.004                             0.995                   0.352
+mit_scale                         0.213              0.343                         0.061                             0.000                   0.521
+noise_sd                          0.000              0.000                         0.000                             0.002                   0.055
+plat_w_scale                      0.022              0.002                         0.004                             0.003                   0.207
+sens_scale                        0.011              0.018                         0.003                             0.000                   0.002
+sev_shift                         0.314              0.018                         0.049                             0.008                   0.565
+stealth_scale                     0.038              0.062                         0.013                             0.000                   0.038
+undet_frac                        0.239              0.385                         0.021                             0.000                   0.597
+Sum S1 per output: {'Y1_ResidualASR_BundleAll': 0.978, 'Y2_DefenseBenefit': 0.96, 'Y3_AdaptiveErosion_BundleAll': 0.967, 'Y4_LayerGap_CtrlLogic_minus_Data': 0.993, 'Y5_CLAFv2_chain_A1A4A8': 0.233}
+--- jitter=0.0
+                                                            Claim  Value_under_prior
+C1 Bundle_All has the lowest residual ASR of all 9 configurations              0.997
+          C2 Bundle_All cuts residual ASR by >= 50% vs No Defense              0.598
+ C3 Control+Logic attacks exceed Data attacks (undefended) by > 0              1.000
+      C3b ... by more than 0.03 (detectable at N=500 x 9 attacks)              0.098
+            C4 Adaptive attacker raises Bundle_All ASR by >= 0.05              0.999
+     C5 Same best single defense as nominal (D2 Tool Attestation)              1.000
+         C6 Single-defense ranking: median Kendall tau vs nominal              1.000
+                   C7 Residual ASR of Bundle_All stays above 0.20              0.909
+{'Y1_ResidualASR_BundleAll': array([0.163, 0.381, 0.619]), 'Y2_DefenseBenefit': array([0.276, 0.442, 0.634]), 'Y3_AdaptiveErosion_BundleAll': array([0.086, 0.168, 0.267]), 'Y4_LayerGap_CtrlLogic_minus_Data': array([0.005, 0.018, 0.032]), 'Y5_CLAFv2_chain_A1A4A8': array([1.079, 1.987, 4.672])}
+D2_Tool_Attestation    1.0
+Name: proportion, dtype: float64
+--- jitter=0.2
+                                                            Claim  Value_under_prior
+C1 Bundle_All has the lowest residual ASR of all 9 configurations              0.852
+          C2 Bundle_All cuts residual ASR by >= 50% vs No Defense              0.579
+ C3 Control+Logic attacks exceed Data attacks (undefended) by > 0              1.000
+      C3b ... by more than 0.03 (detectable at N=500 x 9 attacks)              0.098
+            C4 Adaptive attacker raises Bundle_All ASR by >= 0.05              0.999
+     C5 Same best single defense as nominal (D2 Tool Attestation)              0.623
+         C6 Single-defense ranking: median Kendall tau vs nominal              0.733
+                   C7 Residual ASR of Bundle_All stays above 0.20              0.909
+{'Y1_ResidualASR_BundleAll': array([0.163, 0.386, 0.63 ]), 'Y2_DefenseBenefit': array([0.263, 0.436, 0.636]), 'Y3_AdaptiveErosion_BundleAll': array([0.086, 0.168, 0.267]), 'Y4_LayerGap_CtrlLogic_minus_Data': array([0.005, 0.018, 0.032]), 'Y5_CLAFv2_chain_A1A4A8': array([1.079, 1.968, 4.657])}
+D2_Tool_Attestation         0.623
+D5_Consensus_Protocol       0.270
+D3_Response_Verification    0.099
+D4_Agent_Isolation          0.007
+D1_Input_Sanitization       0.001
+Name: proportion, dtype: float64

@@ -1,0 +1,4 @@
+__pycache__/
+*.pyc
+socmini/results_socmini/
+socmini/*.tar.gz

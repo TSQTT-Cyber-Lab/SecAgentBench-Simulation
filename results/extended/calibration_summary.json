@@ -1,0 +1,25 @@
+{
+  "accepted_samples": 42789,
+  "acceptance_rate": 0.1069725,
+  "nominal_summaries": {
+    "T1_data_undef_static": 0.743,
+    "T2_tool_poison_undef_static": 0.8,
+    "T3_all_undef_adaptive": 0.915,
+    "T4_adaptive_over_static_data": 1.215,
+    "T5_D1_relative_cut_data": 0.227
+  },
+  "nominal_violates": {
+    "T1_data_undef_static": true,
+    "T2_tool_poison_undef_static": true,
+    "T3_all_undef_adaptive": true,
+    "T4_adaptive_over_static_data": true,
+    "T5_D1_relative_cut_data": true
+  },
+  "P(Bundle_All lowest residual ASR)": 0.7916754306013227,
+  "P(Bundle_All cuts ASR >= 50%)": 0.9041576106008553,
+  "P(Ctrl+Logic > Data, undefended)": 1.0,
+  "best_single_defense_share": {
+    "D2_Tool_Attestation": 0.996,
+    "D5_Consensus_Protocol": 0.004
+  }
+}

@@ -1,0 +1,12 @@
+,DDR,DDR,Residual_ASR,Residual_ASR,FPR_D,FPR_D,DOI,DOI
+,mean,std,mean,std,mean,std,mean,std
+Defense,,,,,,,,
+Bundle_All,0.277,0.008,0.359,0.008,0.128,0.005,1.48,0.0
+Bundle_D1_D3_D4_D6,0.241,0.007,0.449,0.008,0.101,0.004,1.31,0.0
+D1_Input_Sanitization,0.124,0.005,0.679,0.007,0.053,0.004,1.13,0.0
+D2_Tool_Attestation,0.154,0.004,0.611,0.009,0.02,0.003,1.11,0.0
+D3_Response_Verification,0.143,0.004,0.647,0.008,0.033,0.003,1.15,0.0
+D4_Agent_Isolation,0.095,0.005,0.671,0.007,0.023,0.002,1.12,0.0
+D5_Consensus_Protocol,0.139,0.005,0.632,0.008,0.065,0.003,1.21,0.001
+D6_Behavioral_Monitor,0.128,0.005,0.689,0.006,0.044,0.003,1.1,0.0
+No Defense,0.0,0.0,0.835,0.004,0.0,0.0,1.05,0.0

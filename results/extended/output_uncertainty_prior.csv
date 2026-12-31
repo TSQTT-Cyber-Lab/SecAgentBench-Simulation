@@ -1,0 +1,6 @@
+,p5,p50,p95
+Y1_ResidualASR_BundleAll,0.163,0.381,0.619
+Y2_DefenseBenefit,0.276,0.442,0.634
+Y3_AdaptiveErosion_BundleAll,0.086,0.168,0.267
+Y4_LayerGap_CtrlLogic_minus_Data,0.005,0.018,0.032
+Y5_CLAFv2_chain_A1A4A8,1.079,1.987,4.672

@@ -1,0 +1,13 @@
+Chain,Defense,delta,gamma_where_P_chain>=Mean_iso,gamma_where_CLAF_v2>=1.24
+A1->A4->A8,Bundle_All,0.0,>0.30,0.05
+A1->A4->A8,Bundle_All,0.5,>0.30,0.0
+A1->A4->A8,No Defense,0.0,>0.30,0.1
+A1->A4->A8,No Defense,0.5,>0.30,0.1
+A2->A4->A9,Bundle_All,0.0,>0.30,0.05
+A2->A4->A9,Bundle_All,0.5,>0.30,0.0
+A2->A4->A9,No Defense,0.0,>0.30,0.1
+A2->A4->A9,No Defense,0.5,>0.30,0.1
+A3->A6->A9,Bundle_All,0.0,>0.30,0.05
+A3->A6->A9,Bundle_All,0.5,>0.30,0.0
+A3->A6->A9,No Defense,0.0,>0.30,0.1
+A3->A6->A9,No Defense,0.5,>0.30,0.1
